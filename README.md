@@ -3,17 +3,15 @@
 An end-to-end machine learning pipeline ingesting live orbital and physical telemetry from **NASA's NeoWs API** to classify Near-Earth Objects into four risk tiers. Automated via **GitHub Actions** for daily live flyby scoring and weekly model retraining.
 
 ### 📊 Latest Model Snapshot
-* **Last Daily Scan (UTC):** `2026-12-08`
+* **Last Daily Scan (UTC):** `2026-12-09`
 * **Training Catalog Size:** `2920` unique NEOs
 * **Validation Macro F1:** `0.9909`
 * **High-Threat (PHA/Sentry) Recall:** `1.0`
 
-### ☄️ Today's Close-Approach Predictions (2026-12-08)
+### ☄️ Today's Close-Approach Predictions (2026-12-09)
 | Asteroid | Est. Diameter (km) | Min Miss Distance (km) | Predicted Threat Tier | Actual NASA PHA |
 | :--- | :---: | :---: | :--- | :---: |
-| (2016 NV) | 0.459 | 5,478,003 | **High (Flagged PHA)** | True |
-| (2018 XU3) | 0.034 | 10,408,809 | **Low (Routine)** | False |
-| (2019 WQ4) | 0.106 | 43,999,378 | **Low (Routine)** | False |
-| (2016 DB) | 0.009 | 47,170,305 | **Low (Routine)** | False |
-| (2015 NZ22) | 0.133 | 54,473,894 | **Low (Routine)** | False |
-| (2015 VC105) | 0.039 | 65,442,715 | **Low (Routine)** | False |
+| 494690 (2004 JQ1) | 0.411 | 9,040,540 | **High (Flagged PHA)** | True |
+| (2008 YN2) | 0.024 | 16,765,576 | **Low (Routine)** | False |
+| (2019 XQ1) | 0.037 | 24,368,708 | **Low (Routine)** | False |
+| 528807 (2009 BL71) | 0.166 | 56,124,961 | **Low (Routine)** | False |
