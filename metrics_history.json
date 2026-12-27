@@ -28,5 +28,11 @@
     "total_neos": 4840,
     "macro_f1": 0.9927,
     "pha_recall": 0.9865
+  },
+  {
+    "run_date": "2026-12-27",
+    "total_neos": 5826,
+    "macro_f1": 0.982,
+    "pha_recall": 0.94
   }
 ]
